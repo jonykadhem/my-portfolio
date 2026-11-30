@@ -775,3 +775,153 @@ footer {
     background: var(--primary-color);
     border-radius: 5px;
 }
+
+/* =====================================
+   EXPERIENCE & EDUCATION TIMELINE
+===================================== */
+
+.timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 20px 0 0 10px;
+    padding-left: 35px;
+}
+
+/* Vertical line */
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 5px;
+    bottom: 10px;
+    width: 2px;
+    background: linear-gradient(
+        to bottom,
+        var(--primary-color),
+        var(--secondary-color),
+        transparent
+    );
+}
+
+/* Timeline item */
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+/* Timeline dot */
+
+.timeline-dot {
+    position: absolute;
+    left: -35px;
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    background: var(--primary-color);
+    border: 3px solid var(--bg-color);
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgba(91, 140, 255, 0.7);
+}
+
+/* Timeline content card */
+
+.timeline-content {
+    background: linear-gradient(
+        145deg,
+        #121d30,
+        #0d1422
+    );
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 25px 30px;
+    transition: 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateX(6px);
+    border-color: rgba(91, 140, 255, 0.6);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Date */
+
+.timeline-date {
+    display: inline-block;
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Job title */
+
+.timeline-content h3 {
+    color: var(--text-color);
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+/* Company */
+
+.timeline-content h4 {
+    color: #9b6dff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Description */
+
+.timeline-content p {
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Experience tags */
+
+.experience-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.experience-tags span {
+    background: rgba(91, 140, 255, 0.1);
+    color: #8eb1ff;
+    border: 1px solid rgba(91, 140, 255, 0.2);
+    padding: 6px 11px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 768px) {
+
+    .timeline {
+        margin-left: 5px;
+        padding-left: 25px;
+    }
+
+    .timeline-dot {
+        left: -25px;
+    }
+
+    .timeline-content {
+        padding: 20px;
+    }
+
+    .timeline-content h3 {
+        font-size: 17px;
+    }
+
+    .timeline-content p {
+        font-size: 13px;
+    }
+}
